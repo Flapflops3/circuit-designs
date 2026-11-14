@@ -1,12 +1,5 @@
-# 电路设计
+# circuit-designs
 
-四份 EDA 工程，使用简洁文件名：
+项目目的、文件说明和运行过程见 [中文说明](../README.md)。
 
-- `board_layout.epro`：PCB 布局练习。
-- `led_board.epro`：LED 板设计。
-- `led_sequence.epro`：流水灯电路。
-- `fish_tank.epro`：鱼缸控制电路。
-
-文件是嘉立创 EDA 专业版工程容器。已检查归档完整性、项目 JSON、图页和 PCB 引用，清除发现的身份文字并重置归档时间。元件库信息与连接关系保留。
-
-未在 EDA 编辑器中打开验证，未进行电气规则、仿真或实物测试；本目录没有配套固件。文档报告、视频和未检查的原始压缩包未收录。
+See the [English guide](../README.en.md) for purpose, file responsibilities and execution flow.
