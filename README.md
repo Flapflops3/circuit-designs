@@ -25,3 +25,5 @@ python -m unittest discover -s tests -v
 ```
 
 这些检查只验证文件结构。工程尚未在本次发布中完成 EDA 编辑器、ERC/DRC、仿真或实物验证，控制电路也没有配套固件。
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>

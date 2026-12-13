@@ -25,3 +25,5 @@ python -m unittest discover -s tests -v
 ```
 
 These checks establish file structure only. Editor import, ERC/DRC, simulation and hardware operation have not been verified for this release. Controller firmware is not included.
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
