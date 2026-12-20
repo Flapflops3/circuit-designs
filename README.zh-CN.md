@@ -1,6 +1,6 @@
-# 电路设计 · Circuit Designs
+<p align="center"><strong>简体中文</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[English](README.en.md)
+# 电路设计 · Circuit Designs
 
 用不同规模的电路练习元件选择、原理图连接和 PCB 布局，是这组作品的共同目的。简单的灯光电路用于理解信号与驱动，鱼缸控制工程则把多个功能模块放进同一个设计中。
 

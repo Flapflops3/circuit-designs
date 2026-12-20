@@ -1,6 +1,6 @@
-# Circuit Designs
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.md">English</a></p>
 
-[Chinese edition](README.zh-CN.md)
+# Circuit Designs
 
 These projects use circuits of different sizes to explore component selection, schematic connections and PCB layout. The lighting exercises focus on signals and outputs; the aquarium controller brings several functional blocks into one design.
 

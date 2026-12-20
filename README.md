@@ -1,3 +1,5 @@
+<p align="center"><a href="README.zh-CN.md">简体中文</a>　·　<a href="README.ja.md">日本語</a>　·　<strong>English</strong> <a href="README.en.md">(extended notes)</a></p>
+
 ![Circuit Designs · A fish with a light bulb](.github/cover.png)
 
 **Circuit Designs** collects four EasyEDA Pro projects. Start with a sequence of LEDs, then trace the connections between the separate blocks of an aquarium controller
